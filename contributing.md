@@ -182,7 +182,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*GTA 5 · Updated 2026-12-30 · Shared under the MIT License*
+*GTA 5 · Updated 2026-12-31 · Shared under the MIT License*
 
 
-Updated 2026-12-30.
+Updated 2026-12-31.
